@@ -1,13 +1,3 @@
-<!DOCTYPE html>
-<html lang="no">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Villa Ella – Ferdig oppgradert</title>
-
-<meta name="description" content="Villa Ella. Moderne arkitektur, norske tradisjoner og gjennomtenkte materialvalg. Et boligkonsept basert på 35 års erfaring.">
-
 <style>
 
 :root {
@@ -16,7 +6,6 @@
     --brown: #39291e;
     --dark: #29251f;
     --muted: #74695e;
-    --white: #ffffff;
 }
 
 * {
@@ -39,15 +28,15 @@ body {
 h1, h2, h3 {
     font-family: Georgia, 'Times New Roman', serif;
     font-weight: normal;
-    line-height: 1.25;
+    line-height: 1.2;
 }
 
 h1 {
-    font-size: clamp(34px, 4.5vw, 62px);
+    font-size: clamp(32px, 4vw, 60px);
 }
 
 h2 {
-    font-size: clamp(30px, 3.5vw, 46px);
+    font-size: clamp(30px, 3.5vw, 48px);
     margin-bottom: 25px;
 }
 
@@ -57,13 +46,13 @@ h3 {
 }
 
 p {
-    margin-bottom: 18px;
     font-size: 16px;
+    margin-bottom: 18px;
 }
 
 a {
-    color: inherit;
     text-decoration: none;
+    color: inherit;
 }
 
 img {
@@ -72,40 +61,40 @@ img {
 }
 
 section {
-    scroll-margin-top: 30px;
-}
-
-.eyebrow {
-    font-size: 11px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-    color: var(--muted);
+    scroll-margin-top: 25px;
 }
 
 .container {
-    max-width: 1400px;
+    max-width: 1450px;
     margin: auto;
-    padding: 90px 7%;
+    padding: 90px 8%;
+}
+
+.narrow {
+    max-width: 800px;
+    margin: auto;
 }
 
 .center {
     text-align: center;
 }
 
-.narrow {
-    max-width: 850px;
-    margin: auto;
+.eyebrow {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--muted);
+    margin-bottom: 22px;
 }
 
 .button {
     display: inline-block;
+    padding: 15px 32px;
     background: var(--brown);
     color: var(--cream);
-    padding: 15px 30px;
-    margin-top: 15px;
     font-size: 13px;
     letter-spacing: 1px;
+    margin-top: 15px;
     transition: opacity 0.2s;
 }
 
@@ -116,12 +105,12 @@ section {
 /* HEADER */
 
 header {
-    background: var(--cream);
-    min-height: 105px;
-    padding: 15px 5%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    min-height: 105px;
+    background: var(--cream);
     gap: 30px;
 }
 
@@ -133,51 +122,43 @@ header {
 nav {
     display: flex;
     align-items: center;
-    gap: 25px;
-    flex-wrap: wrap;
+    gap: 40px;
 }
 
 nav a {
-    font-size: 13px;
+    font-size: 14px;
     color: var(--brown);
 }
 
 nav a:hover {
     text-decoration: underline;
-    text-underline-offset: 5px;
+    text-underline-offset: 6px;
 }
 
-/* FORSIDEBILDE */
-
-.hero {
-    width: 100%;
-    background: var(--sand);
-}
+/* FORSIDE */
 
 .hero img {
     width: 100%;
     height: auto;
 }
 
-/* INTRODUKSJON */
-
 .intro {
+    padding: 75px 8%;
     text-align: center;
-    padding: 75px 8% 85px;
 }
 
 .intro h1 {
     color: var(--brown);
-    margin-bottom: 30px;
+    margin-bottom: 28px;
 }
 
 .intro p {
-    max-width: 760px;
+    max-width: 740px;
     margin: 0 auto 18px;
     font-size: 18px;
 }
 
-/* BOLIGEN */
+/* BILDE OG TEKST */
 
 .split {
     display: grid;
@@ -185,32 +166,34 @@ nav a:hover {
     align-items: stretch;
 }
 
+.split-image {
+    min-height: 500px;
+}
+
 .split-image img {
     width: 100%;
     height: 100%;
-    min-height: 520px;
     object-fit: cover;
 }
 
 .split-text {
     background: var(--sand);
-    padding: 75px 12%;
+    padding: 70px 12%;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
-.gallery {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    padding: 15px;
+.full-image img {
+    width: 100%;
+    height: auto;
 }
 
-.gallery img {
-    height: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+.image-caption {
+    padding: 12px 6%;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: right;
 }
 
 /* PLANLØSNING */
@@ -218,24 +201,23 @@ nav a:hover {
 .floor-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 45px;
+    gap: 60px;
     margin-top: 45px;
 }
 
 .floor-card {
-    border-top: 1px solid #cfc3b5;
+    border-top: 1px solid #c9bbaa;
     padding-top: 25px;
 }
 
 .floor-card ul {
     list-style: none;
-    margin-top: 20px;
 }
 
 .floor-card li {
-    padding: 8px 0;
-    border-bottom: 1px solid #e4dbcf;
     font-size: 15px;
+    padding: 7px 0;
+    border-bottom: 1px solid #e5dcd0;
 }
 
 .note {
@@ -244,22 +226,48 @@ nav a:hover {
     margin-top: 30px;
 }
 
+/* KONSEPT */
+
+.concept {
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+}
+
+.concept .eyebrow {
+    color: #cbb9a6;
+}
+
+.concept h2 {
+    font-size: clamp(35px, 5vw, 65px);
+}
+
+.concept p {
+    max-width: 730px;
+    margin: 0 auto 15px;
+    font-size: 18px;
+}
+
 /* STANDARDLEVERANSE */
 
 .materials {
-    background: var(--sand);
+    background: var(--cream);
 }
 
 .material-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 35px;
-    margin-top: 50px;
+    gap: 40px;
+    margin-top: 45px;
 }
 
 .material-card {
-    padding: 25px 0;
     border-top: 1px solid #c9bbaa;
+    padding: 25px 0 10px;
+}
+
+.material-card h3 {
+    font-size: 24px;
 }
 
 .material-card p {
@@ -267,52 +275,84 @@ nav a:hover {
     color: #62574c;
 }
 
-.statement {
-    padding: 60px 20px 0;
-    text-align: center;
+/* Fremtidige produktbilder */
+
+.material-card img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 22px;
 }
 
-.statement h2 {
-    margin-bottom: 12px;
+.statement {
+    text-align: center;
+    padding-top: 45px;
+}
+
+.statement h3 {
+    font-size: 30px;
+    color: var(--brown);
 }
 
 /* INTERIØRKONSEPTER */
+
+.interior {
+    background: var(--sand);
+}
 
 .interior-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    margin-top: 45px;
+    margin-top: 40px;
 }
 
 .interior-card {
-    background: var(--sand);
+    background: var(--cream);
 }
 
 .interior-color {
-    height: 180px;
+    height: 210px;
 }
 
 .light {
-    background: #ded1ba;
+    background: linear-gradient(
+        120deg,
+        #f1eade 0%,
+        #e0d3bd 45%,
+        #c6a77d 100%
+    );
 }
 
 .warm {
-    background: #a58b70;
+    background: linear-gradient(
+        120deg,
+        #d9c6ad 0%,
+        #ae9377 45%,
+        #8d6a48 100%
+    );
 }
 
 .dark {
-    background: #554438;
+    background: linear-gradient(
+        120deg,
+        #a39380 0%,
+        #6d5541 45%,
+        #392e25 100%
+    );
 }
 
 .interior-text {
     padding: 30px;
 }
 
+.interior-text p {
+    font-size: 15px;
+}
+
 .palette {
     display: flex;
-    gap: 6px;
-    margin-bottom: 20px;
+    gap: 5px;
+    margin-bottom: 22px;
 }
 
 .palette span {
@@ -320,30 +360,26 @@ nav a:hover {
     height: 30px;
 }
 
-/* BYGGEMETODE */
-
-.building {
-    background: var(--sand);
-}
+/* ERFARING */
 
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    text-align: center;
-    margin: 50px 0;
+    margin: 45px 0;
 }
 
 .stat {
-    padding: 25px 10px;
     border-top: 1px solid #c9bbaa;
+    padding: 25px 10px;
+    text-align: center;
 }
 
 .stat-number {
     font-family: Georgia, serif;
-    font-size: clamp(35px, 5vw, 60px);
-    color: var(--brown);
+    font-size: clamp(38px, 5vw, 65px);
     line-height: 1.3;
+    color: var(--brown);
 }
 
 .stat-label {
@@ -354,33 +390,32 @@ nav a:hover {
 /* EGEN TOMT */
 
 .land {
-    background: var(--brown);
-    color: var(--cream);
+    background: var(--sand);
     text-align: center;
-}
-
-.land .eyebrow {
-    color: #cbb9a6;
-}
-
-.land .button {
-    background: var(--cream);
-    color: var(--brown);
 }
 
 /* KONTAKT */
 
 .contact {
-    background: var(--sand);
+    background: var(--brown);
+    color: var(--cream);
     text-align: center;
+}
+
+.contact .eyebrow {
+    color: #cbb9a6;
+}
+
+.contact .button {
+    background: var(--cream);
+    color: var(--brown);
 }
 
 /* FOOTER */
 
 footer {
-    padding: 45px 7%;
     text-align: center;
-    background: var(--cream);
+    padding: 45px 8%;
 }
 
 footer img {
@@ -396,33 +431,45 @@ footer p {
 
 /* MOBIL */
 
-@media (max-width: 1000px) {
+@media (max-width: 900px) {
 
     header {
         flex-direction: column;
-        padding: 20px 5%;
         gap: 20px;
     }
 
     nav {
+        gap: 15px 25px;
         justify-content: center;
-        gap: 12px 20px;
-    }
-
-    nav a {
-        font-size: 12px;
+        flex-wrap: wrap;
     }
 
     .material-grid {
         grid-template-columns: 1fr 1fr;
     }
 
+    .split-text {
+        padding: 50px 8%;
+    }
+
 }
 
-@media (max-width: 700px) {
+@media (max-width: 650px) {
+
+    header {
+        padding: 20px 4%;
+    }
 
     .logo {
-        width: 135px;
+        width: 130px;
+    }
+
+    nav {
+        gap: 12px 20px;
+    }
+
+    nav a {
+        font-size: 12px;
     }
 
     .container {
@@ -438,38 +485,46 @@ footer p {
     }
 
     .split,
-    .gallery,
     .floor-grid,
     .material-grid,
     .interior-grid {
         grid-template-columns: 1fr;
     }
 
-    .split-image img {
+    .split-image {
         min-height: 0;
+    }
+
+    .split-image img {
         height: auto;
     }
 
     .split-text {
-        padding: 50px 7%;
-    }
-
-    .gallery {
-        gap: 10px;
-        padding: 10px;
-    }
-
-    .stats {
-        grid-template-columns: 1fr;
-        gap: 10px;
+        padding: 45px 7%;
     }
 
     .material-grid {
-        gap: 10px;
+        gap: 12px;
     }
 
     .floor-grid {
         gap: 30px;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .stat-number {
+        font-size: 32px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .interior-color {
+        height: 170px;
     }
 
 }
@@ -485,24 +540,20 @@ footer p {
 
     <a href="#hjem">
         <img class="logo"
-             src="./logo.webp"
-             alt="Villa Ella"
-             onerror="this.onerror=null;this.src='./ogo.webp';">
+             src="./ogo.webp"
+             alt="Villa Ella">
     </a>
 
-    <nav>
+    <nav aria-label="Hovedmeny">
         <a href="#boligen">Våre boliger</a>
-        <a href="#materialer">Ferdig oppgradert</a>
-        <a href="#interior">Interiørkonsepter</a>
-        <a href="#byggemetode">Slik bygger vi</a>
-        <a href="#tomt">Har du egen tomt?</a>
+        <a href="#konsept">Vårt konsept</a>
         <a href="#omoss">Om oss</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
 
 </header>
 
-<!-- FORSIDEBILDE UTEN TEKST -->
+<!-- FORSIDE -->
 
 <section class="hero" id="hjem">
 
@@ -512,7 +563,7 @@ footer p {
 
 </section>
 
-<!-- HOVEDBUDSKAP -->
+<!-- INTRO -->
 
 <section class="intro">
 
@@ -525,15 +576,10 @@ footer p {
     </h1>
 
     <p>
-        Med 35 års erfaring innen boligbygging har vi utviklet
-        et nytt boligkonsept hvor arkitektur, materialvalg
-        og funksjonalitet danner en gjennomtenkt helhet.
-    </p>
-
-    <p>
-        Vår filosofi er enkel:
-        Det du vanligvis må oppgradere,
-        skal allerede være inkludert.
+        Med 35 års erfaring innen boligbygging har vi
+        utviklet et boligkonsept hvor arkitektur,
+        naturlige materialer og gjennomtenkte detaljer
+        danner en helhet.
     </p>
 
     <a href="#boligen" class="button">
@@ -544,55 +590,35 @@ footer p {
 
 <!-- VÅRE BOLIGER -->
 
-<section id="boligen">
+<section class="split" id="boligen">
 
-    <div class="split">
+    <div class="split-image">
 
-        <div class="split-image">
-
-            <img src="./Moderne inngang med varm kveldsbelysning.png"
-                 alt="Villa Ella – inngangsparti og arkitektoniske detaljer"
-                 loading="lazy">
-
-        </div>
-
-        <div class="split-text">
-
-            <div class="eyebrow">Våre boliger</div>
-
-            <h2>Med røtter i norsk byggetradisjon.</h2>
-
-            <p>
-                Etter å ha bygget flere hundre boliger,
-                mange av dem moderne funkisboliger med flate tak,
-                tror vi tiden er inne for å hente frem igjen
-                elementer fra den norske byggetradisjonen.
-            </p>
-
-            <p>
-                Saltak, arker og naturlige materialer kombinert
-                med store vindusflater og moderne arkitektur
-                gir boligen et tidløst uttrykk.
-            </p>
-
-            <p>
-                Samtidig har vi valgt en tradisjonell takform
-                som gir naturlig avrenning av regn og smeltevann.
-            </p>
-
-        </div>
+        <img src="./Moderne inngang med varm kveldsbelysning.png"
+             alt="Villa Ella – inngangsparti"
+             loading="lazy">
 
     </div>
 
-    <div class="gallery">
+    <div class="split-text">
 
-        <img src="./Moderne skandinavisk hus ved innsjøen.png"
-             alt="Villa Ella – fasade og terrasse"
-             loading="lazy">
+        <div class="eyebrow">Våre boliger</div>
 
-        <img src="./Æ_113_NO_2026 - House_0 - Concept design_Visualization.png"
-             alt="Villa Ella – utvendig arkitektur"
-             loading="lazy">
+        <h2>Med røtter i norsk byggetradisjon.</h2>
+
+        <p>
+            Etter å ha bygget flere hundre boliger,
+            mange av dem funkisboliger med flate tak,
+            tror vi tiden er inne for å hente frem
+            elementer fra den norske byggetradisjonen.
+        </p>
+
+        <p>
+            Saltak, arker og naturlige materialer
+            møter store vindusflater og moderne arkitektur.
+            En tidløs bolig med karakter og naturlig
+            avrenning av regn og smeltevann.
+        </p>
 
     </div>
 
@@ -606,14 +632,13 @@ footer p {
 
         <div class="narrow center">
 
-            <div class="eyebrow">Planløsningen</div>
+            <div class="eyebrow">Gjennomtenkt planløsning</div>
 
             <h2>Et hjem for hele familien.</h2>
 
             <p>
-                Planløsningen er utviklet med tanke på både
-                fellesskap og privatliv. Naturlige samlingspunkter
-                kombineres med egne soner for familiens medlemmer.
+                Åpne, sosiale oppholdsrom og private soner
+                gir plass til både fellesskap og privatliv.
             </p>
 
         </div>
@@ -627,20 +652,19 @@ footer p {
                 <h3>Fellesskap og privatliv.</h3>
 
                 <p>
-                    Åpne og sosiale oppholdsrom kombinert
-                    med en privat foreldreavdeling.
+                    En åpen og sosial hovedetasje
+                    med egen foreldreavdeling.
                 </p>
+
+                <!-- Fremtidig plantegning første etasje -->
 
                 <ul>
                     <li>Åpen kjøkken- og stueløsning</li>
-                    <li>Hovedsoverom</li>
-                    <li>Walk-in-garderobe</li>
+                    <li>Hovedsoverom med walk-in-garderobe</li>
                     <li>Privat bad til hovedsoverom</li>
                     <li>Romslig entré</li>
                     <li>Separat gjestetoalett</li>
                 </ul>
-
-                <!-- Endelig plantegning legges inn her -->
 
             </div>
 
@@ -652,8 +676,10 @@ footer p {
 
                 <p>
                     En egen etasje med gode soverom
-                    og et naturlig samlingspunkt i den store arken.
+                    og TV-stue i den store arken.
                 </p>
+
+                <!-- Fremtidig plantegning andre etasje -->
 
                 <ul>
                     <li>Tre soverom</li>
@@ -662,23 +688,58 @@ footer p {
                     <li>Store vindusflater og naturlig lys</li>
                 </ul>
 
-                <!-- Endelig plantegning legges inn her -->
-
             </div>
 
         </div>
 
         <p class="note center">
-            Planløsningen er under endelig bearbeiding.
+            Endelige plantegninger kommer.
         </p>
 
     </div>
 
 </section>
 
-<!-- FERDIG OPPGRADERT -->
+<!-- STORT BOLIGBILDE -->
 
-<section class="materials" id="materialer">
+<section class="full-image">
+
+    <img src="./Æ_113_NO_2026 - House_0 - Concept design_Visualization.png"
+         alt="Villa Ella – arkitektonisk konsept"
+         loading="lazy">
+
+    <div class="image-caption">
+        Foreløpig arkitektonisk illustrasjon
+    </div>
+
+</section>
+
+<!-- VÅRT KONSEPT -->
+
+<section class="concept" id="konsept">
+
+    <div class="container">
+
+        <div class="eyebrow">Vår filosofi</div>
+
+        <h2>Ferdig oppgradert.</h2>
+
+        <p>
+            Det du vanligvis må oppgradere,
+            skal allerede være inkludert.
+        </p>
+
+        <p>
+            Ikke som tilvalg. Som standard.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- STANDARDLEVERANSE -->
+
+<section class="materials">
 
     <div class="container">
 
@@ -686,128 +747,139 @@ footer p {
 
             <div class="eyebrow">Materialer og detaljer</div>
 
-            <h2>Ferdig oppgradert.</h2>
+            <h2>Gjennomført i alle ledd.</h2>
 
             <p>
-                Gjennom mange år med boligbygging har vi erfart
-                at kundene ofte ønsker å oppgradere standardleveransen.
-            </p>
-
-            <p>
-                Med Villa Ella har vi valgt å tenke annerledes.
-                Materialer, innredning og arkitektoniske detaljer
-                er koordinert til en gjennomtenkt helhet.
+                Vi har valgt å koordinere materialer,
+                innredning og detaljer allerede fra starten.
+                Resultatet skal være en bolig hvor alt
+                harmonerer.
             </p>
 
         </div>
 
         <div class="material-grid">
 
-            <div class="material-card">
+            <article class="material-card">
+
+                <!-- Produktbilde parkett -->
+
                 <h3>Limt eikeparkett</h3>
-                <p>
-                    Ekte treverk med et naturlig og tidløst uttrykk.
-                    Parketten limes til underlaget.
-                </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Eikedører</h3>
                 <p>
-                    Innerdører i eik med en høyde på 220 cm,
-                    tilpasset boligens øvrige materialer.
+                    Ekte eikeparkett som limes til underlaget,
+                    med et naturlig og tidløst uttrykk.
                 </p>
-            </div>
 
-            <div class="material-card">
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde dører -->
+
+                <h3>Eikedører – 220 cm</h3>
+
+                <p>
+                    Høye innerdører i eik som understreker
+                    boligens arkitektur og romfølelse.
+                </p>
+
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde trapp -->
+
                 <h3>Eiketrapp og detaljer</h3>
+
                 <p>
                     Trapp, gulvlister og blomsterbrett
                     i harmonerende eiketoner.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Komplett kjøkken</h3>
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde kjøkken -->
+
+                <h3>Eksklusivt kjøkken</h3>
+
                 <p>
-                    Eksklusiv kjøkkeninnredning med hvitevarer,
-                    gjennomtenkte materialvalg og god funksjonalitet.
+                    Komplett kjøkken med hvitevarer,
+                    gjennomtenkt design og god funksjonalitet.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Baderom</h3>
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde baderom -->
+
+                <h3>Gjennomførte baderom</h3>
+
                 <p>
-                    Gjennomførte baderom med fliser
-                    og eksklusiv baderomsinnredning.
+                    Flislagte baderom med eksklusiv
+                    baderomsinnredning.
                 </p>
-            </div>
 
-            <div class="material-card">
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde garderobe -->
+
                 <h3>Garderober</h3>
+
                 <p>
-                    Garderobeløsninger som er koordinert
+                    Garderobeløsninger koordinert
                     med boligens øvrige interiør.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Listfrie overganger</h3>
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde listfrie overganger -->
+
+                <h3>Rene linjer</h3>
+
                 <p>
-                    Malte flater med rene linjer og listfrie
-                    overganger mot tak og rundt vinduer.
+                    Malte flater og listfrie overganger
+                    mot tak og rundt vinduer.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Belysning</h3>
+            </article>
+
+            <article class="material-card">
+
+                <!-- Produktbilde belysning -->
+
+                <h3>Integrert belysning</h3>
+
                 <p>
-                    Integrerte downlights og en gjennomtenkt
-                    belysningsplan tilpasset boligens rom.
+                    Downlights og gjennomtenkt belysning
+                    tilpasset boligens rom.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Gulvvarme</h3>
+            </article>
+
+            <article class="material-card">
+
+                <h3>Varme og komfort</h3>
+
                 <p>
                     Varmekabler i alle rom er planlagt
                     som en del av standardleveransen.
                 </p>
-            </div>
 
-            <div class="material-card">
-                <h3>Brent trekledning</h3>
-                <p>
-                    Mørkebrun, brent, børstet og oljet trekledning
-                    med naturlig struktur og karakter.
-                </p>
-            </div>
-
-            <div class="material-card">
-                <h3>Sort taktekking</h3>
-                <p>
-                    Tradisjonell takform kombinert med
-                    moderne, sort taktekking.
-                </p>
-            </div>
-
-            <div class="material-card">
-                <h3>Sorte utvendige detaljer</h3>
-                <p>
-                    Sorte vinduer, beslag, takrenner og nedløp
-                    skaper et gjennomgående arkitektonisk uttrykk.
-                </p>
-            </div>
+            </article>
 
         </div>
 
         <div class="statement">
 
-            <h2>Alt dette er planlagt som standard.</h2>
-
-            <p>
-                Gjennomtenkt fra første strek til siste detalj.
-            </p>
+            <h3>Alt dette er planlagt som standard.</h3>
 
         </div>
 
@@ -815,9 +887,46 @@ footer p {
 
 </section>
 
+<!-- UTVENDIGE MATERIALER -->
+
+<section class="split">
+
+    <div class="split-text">
+
+        <div class="eyebrow">Utvendige materialer</div>
+
+        <h2>Naturlig karakter.</h2>
+
+        <p>
+            Mørkebrun, brent, børstet og oljet trekledning
+            gir boligen et naturlig og karakterfullt uttrykk.
+        </p>
+
+        <p>
+            Sort taktekking, sorte vinduer og beslag
+            skaper en gjennomgående kontrast mot treverket.
+        </p>
+
+        <p>
+            En kombinasjon av tradisjonelle materialer
+            og moderne arkitektoniske detaljer.
+        </p>
+
+    </div>
+
+    <div class="split-image">
+
+        <img src="./Moderne skandinavisk hus ved innsjøen.png"
+             alt="Mørkebrun trekledning og sorte arkitektoniske detaljer"
+             loading="lazy">
+
+    </div>
+
+</section>
+
 <!-- INTERIØRKONSEPTER -->
 
-<section id="interior">
+<section class="interior">
 
     <div class="container">
 
@@ -828,9 +937,9 @@ footer p {
             <h2>Tre interiørkonsepter.</h2>
 
             <p>
-                Vi utvikler tre forskjellige interiørkonsepter
-                hvor gulv, dører, trapp, innredning, fliser
-                og veggfarger er koordinert til en helhet.
+                Tre forskjellige fargeunivers hvor parkett,
+                dører, trapp, kjøkken, garderober, fliser
+                og veggfarger harmonerer.
             </p>
 
             <p>
@@ -842,7 +951,7 @@ footer p {
 
         <div class="interior-grid">
 
-            <div class="interior-card">
+            <article class="interior-card">
 
                 <div class="interior-color light"></div>
 
@@ -867,9 +976,9 @@ footer p {
 
                 </div>
 
-            </div>
+            </article>
 
-            <div class="interior-card">
+            <article class="interior-card">
 
                 <div class="interior-color warm"></div>
 
@@ -889,14 +998,14 @@ footer p {
 
                     <p>
                         Varmt, harmonisk og sofistikert.
-                        Varme eiketoner og naturinspirerte jordfarger.
+                        Varme eiketoner og naturlige jordfarger.
                     </p>
 
                 </div>
 
-            </div>
+            </article>
 
-            <div class="interior-card">
+            <article class="interior-card">
 
                 <div class="interior-color dark"></div>
 
@@ -921,39 +1030,37 @@ footer p {
 
                 </div>
 
-            </div>
+            </article>
 
         </div>
 
         <p class="note center">
             Interiørkonseptene er under utvikling.
-            Endelige materialer og fargekombinasjoner kommer.
+            Endelige materialer og produktbilder kommer.
         </p>
-
-        <div class="statement">
-
-            <h3>
-                Du velger uttrykket.<br>
-                Vi har allerede tenkt på detaljene.
-            </h3>
-
-        </div>
 
     </div>
 
 </section>
 
-<!-- SLIK BYGGER VI -->
+<!-- OM OSS OG BYGGEMETODE -->
 
-<section class="building" id="byggemetode">
+<section id="omoss">
 
     <div class="container">
 
         <div class="narrow center">
 
-            <div class="eyebrow">Erfaring og byggemetode</div>
+            <div class="eyebrow">Om Villa Ella</div>
 
             <h2>Vi bygger på erfaring.</h2>
+
+            <p>
+                Villa Ella er resultatet av 35 års erfaring
+                med boligbygging, interesse for arkitektur
+                og et ønske om å bygge boliger vi selv
+                ville ønsket å bo i.
+            </p>
 
         </div>
 
@@ -993,17 +1100,13 @@ footer p {
 
         <div class="narrow center">
 
-            <p>
-                Vi bygger med precut – ferdig tilpassede
-                konstruksjonsmaterialer som legger til rette
-                for presis montering, effektiv fremdrift
-                og mindre materialsvinn.
-            </p>
+            <h3>En effektiv og gjennomtenkt byggemetode.</h3>
 
             <p>
-                Gjennom god planlegging, standardiserte
-                og gjennomarbeidede løsninger legger vi grunnlaget
-                for en effektiv og forutsigbar byggeprosess.
+                Vi bygger med precut – ferdig tilpassede
+                konstruksjonsmaterialer som gir grunnlag
+                for presis montering, effektiv fremdrift
+                og mindre materialsvinn.
             </p>
 
             <p>
@@ -1020,7 +1123,7 @@ footer p {
 
 <!-- EGEN TOMT -->
 
-<section class="land" id="tomt">
+<section class="land">
 
     <div class="container">
 
@@ -1032,47 +1135,14 @@ footer p {
 
             <p>
                 Har du egen tomt, eller vurderer du å kjøpe en?
-                Vi hjelper deg med å vurdere hvordan en Villa Ella-bolig
-                kan tilpasses tomten, terrenget og omgivelsene.
+                Vi hjelper deg med å vurdere hvordan
+                en Villa Ella-bolig kan tilpasses tomten
+                og omgivelsene.
             </p>
 
             <a href="#kontakt" class="button">
                 Fortell oss om din tomt
             </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- OM OSS -->
-
-<section id="omoss">
-
-    <div class="container">
-
-        <div class="narrow center">
-
-            <div class="eyebrow">Om Villa Ella</div>
-
-            <h2>Boliger vi selv ville ønsket å bo i.</h2>
-
-            <p>
-                Villa Ella er resultatet av 35 års erfaring,
-                interesse for arkitektur og en ambisjon om
-                å levere boliger med et gjennomgående høyt kvalitetsnivå.
-            </p>
-
-            <p>
-                Vi tror på gjennomtenkte løsninger,
-                naturlige materialer og god håndverksmessig utførelse.
-            </p>
-
-            <p>
-                Vårt mål er å bygge boliger
-                vi selv ville ønsket å bo i.
-            </p>
 
         </div>
 
@@ -1097,7 +1167,8 @@ footer p {
                 Ta gjerne kontakt for en uforpliktende samtale.
             </p>
 
-            <a href="mailto:ingolf@ellagroup.eu" class="button">
+            <a href="mailto:ingolf@ellagroup.eu"
+               class="button">
                 Kontakt Villa Ella
             </a>
 
@@ -1119,13 +1190,16 @@ footer p {
 
     <a href="#hjem">
 
-        <img src="./logo.webp"
+        <img src="./ogo.webp"
              alt="Villa Ella"
-             onerror="this.onerror=null;this.src='./ogo.webp';">
+             loading="lazy">
 
     </a>
 
-    <p>Moderne arkitektur. Norske tradisjoner. Ferdig oppgradert.</p>
+    <p>
+        Moderne arkitektur. Norske tradisjoner.
+        Ferdig oppgradert.
+    </p>
 
     <p>&copy; 2026 Villa Ella</p>
 
