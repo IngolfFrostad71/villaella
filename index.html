@@ -3,399 +3,564 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Villa Ella – Ferdig oppgradert</title>
+<meta name="description" content="Villa Ella. Moderne arkitektur, norske tradisjoner og gjennomtenkte materialvalg.">
+
 <style>
+
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
+
 html {
     scroll-behavior: smooth;
 }
+
 body {
-    background: #f6f3ed;
-    color: #392e27;
+    background: #f8f4ed;
+    color: #302820;
     font-family: Arial, sans-serif;
+    line-height: 1.7;
 }
+
 header {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    padding: 15px 6%;
-    gap: 25px;
+    align-items: center;
+    padding: 12px 5%;
+    background: #fdf8f0;
+    min-height: 100px;
 }
+
 .logo {
     width: 155px;
     height: auto;
+    display: block;
 }
+
 nav {
     display: flex;
     align-items: center;
-    gap: 28px;
-    flex-wrap: wrap;
+    gap: 30px;
 }
+
 nav a {
-    color: #392e27;
+    color: #302820;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
 }
+
 nav a:hover {
-    text-decoration: underline;
+    color: #927355;
 }
+
 .hero {
-    min-height: 80vh;
-    background:
-        linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.05)),
-        url("Moderne skandinavisk hus ved innsjøen.png")
-        center center / cover;
+    min-height: 85vh;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     padding: 7%;
     color: white;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.45),
+            rgba(0,0,0,0.05)
+        ),
+        url("Moderne skandinavisk hus ved innsjøen.png");
+    background-size: cover;
+    background-position: center;
+    background-color: #51473d;
 }
+
 .hero-content {
-    max-width: 850px;
+    max-width: 750px;
 }
+
 .eyebrow {
-    font-size: 12px;
-    letter-spacing: 4px;
+    font-size: 13px;
+    letter-spacing: 5px;
     text-transform: uppercase;
-    margin-bottom: 22px;
+    margin-bottom: 24px;
 }
-h1 {
+
+h1, h2, h3 {
     font-family: Georgia, serif;
     font-weight: normal;
-    font-size: clamp(38px, 5vw, 76px);
-    line-height: 1.12;
-}
-.hero p {
-    font-size: 19px;
-    line-height: 1.7;
-    margin: 25px 0;
-    max-width: 620px;
-}
-.button {
-    display: inline-block;
-    padding: 17px 28px;
-    background: #f6f3ed;
-    color: #392e27;
-    text-decoration: none;
-    font-size: 14px;
-    transition: .2s;
-}
-.button:hover {
-    background: #ded4c5;
-}
-.button-dark {
-    background: #392e27;
-    color: white;
-}
-.button-dark:hover {
-    background: #59473a;
-}
-section {
-    padding: 100px 8%;
-}
-h2 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    font-size: clamp(32px, 4vw, 54px);
     line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(36px, 4.2vw, 68px);
     margin-bottom: 25px;
 }
-p {
-    font-size: 17px;
-    line-height: 1.85;
+
+.hero p {
+    font-size: 19px;
+    max-width: 570px;
+    margin-bottom: 32px;
 }
+
+.button {
+    display: inline-block;
+    background: #fdf8f0;
+    color: #302820;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #d8c9b7;
+}
+
+section {
+    scroll-margin-top: 30px;
+}
+
 .intro {
     text-align: center;
+    padding: 100px 8%;
     max-width: 1050px;
     margin: auto;
 }
+
+h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+.intro p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
 .split {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 7%;
-    padding: 0;
-    background: #e9e2d7;
+    background: #eae2d7;
 }
+
 .split img {
     width: 100%;
     height: 100%;
     min-height: 480px;
     object-fit: cover;
-    display: block;
 }
+
 .split-text {
-    padding: 65px 10% 65px 0;
+    padding: 80px 12%;
+    align-self: center;
 }
+
 .split-text p {
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
+
 .materials {
+    padding: 100px 7%;
     text-align: center;
 }
+
+.materials > p {
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
 .material-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-    margin-top: 55px;
+    gap: 24px;
 }
-.material-grid article {
-    border-top: 1px solid #b5a89b;
-    padding-top: 25px;
+
+.material {
+    background: #eee7dc;
+    padding: 40px 25px;
     text-align: left;
 }
-h3 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    font-size: 25px;
-    margin-bottom: 15px;
+
+.material h3 {
+    font-size: 26px;
+    margin-bottom: 16px;
 }
+
 .gallery {
-    padding: 0;
+    padding: 0 7% 90px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
 }
+
 .gallery img {
     width: 100%;
-    display: block;
+    height: 380px;
+    object-fit: cover;
 }
-.gallery-note {
-    padding: 12px 8%;
-    font-size: 12px;
-    color: #65594e;
-}
-.contact {
+
+.land {
+    background: #302820;
+    color: #f8f4ed;
     text-align: center;
-    background: #e9e2d7;
+    padding: 100px 8%;
 }
-.contact p {
-    max-width: 700px;
+
+.land p {
+    max-width: 750px;
     margin: 0 auto 30px;
+    font-size: 18px;
 }
-footer {
-    background: #302720;
-    color: #f6f3ed;
+
+.about {
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 8%;
     text-align: center;
-    padding: 55px 8%;
 }
+
+.about p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+    background: #eae2d7;
+}
+
+.contact p {
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #fdf8f0;
+}
+
+footer img {
+    width: 135px;
+    margin-bottom: 20px;
+}
+
 footer p {
     font-size: 13px;
-    margin-top: 12px;
+    color: #75685b;
 }
-.footer-name {
-    font-family: Georgia, serif;
-    font-size: 30px;
-    letter-spacing: 3px;
-}
-@media (max-width: 800px) {
+
+@media (max-width: 850px) {
+
     header {
         flex-direction: column;
-        gap: 15px;
-        padding: 18px;
+        gap: 20px;
+        padding: 20px;
     }
+
     .logo {
-        width: 125px;
+        width: 135px;
     }
+
     nav {
+        flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 12px 20px;
     }
+
     nav a {
-        font-size: 12px;
+        font-size: 13px;
     }
+
     .hero {
-        min-height: 70vh;
-        padding: 30px 6%;
+        min-height: 75vh;
+        padding: 40px 7%;
     }
-    section {
-        padding: 65px 6%;
+
+    .hero p {
+        font-size: 16px;
     }
-    .split {
+
+    .split,
+    .material-grid,
+    .gallery {
         grid-template-columns: 1fr;
-        gap: 0;
     }
+
     .split img {
         min-height: 280px;
     }
+
     .split-text {
-        padding: 45px 6%;
+        padding: 50px 8%;
     }
-    .material-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
+
+    .gallery img {
+        height: auto;
+    }
+
+    .intro,
+    .materials,
+    .about,
+    .land {
+        padding: 65px 7%;
     }
 }
+
 </style>
 </head>
 
 <body>
 
 <header>
-    <a href="#">
+
+    <a href="#hjem">
         <img class="logo" src="logo.webp" alt="Villa Ella">
     </a>
+
     <nav>
         <a href="#boligen">Boligen</a>
         <a href="#materialer">Materialer og detaljer</a>
         <a href="#tomt">Har du egen tomt?</a>
-        <a href="#om">Om oss</a>
+        <a href="#omoss">Om oss</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
+
 </header>
 
 <main>
 
-<div class="hero">
+<section class="hero" id="hjem">
+
     <div class="hero-content">
-        <div class="eyebrow">Et nytt boligkonsept</div>
+
+        <div class="eyebrow">
+            Et nytt boligkonsept
+        </div>
+
         <h1>
             Moderne arkitektur.<br>
             Norske tradisjoner.<br>
             Ferdig oppgradert.
         </h1>
+
         <p>
             En gjennomført bolig hvor arkitektur,
             naturlige materialer og gjennomtenkte
             detaljer skaper en helhet.
         </p>
+
         <a class="button" href="#boligen">
             Oppdag Villa Ella
         </a>
+
     </div>
-</div>
+
+</section>
 
 <section class="intro" id="boligen">
+
     <div class="eyebrow">Vår filosofi</div>
-    <h2>Et boligkonsept litt utenom det vanlige.</h2>
+
+    <h2>En bolig litt utenom det vanlige.</h2>
+
     <p>
-        Vi mener at en gjennomført bolig ikke skal
-        være avhengig av en lang liste med tilvalg.
-        Villa Ella utvikles med en enkel filosofi:
-        Det du vanligvis må oppgradere,
-        skal allerede være inkludert.
+        Villa Ella er utviklet med en enkel filosofi:
+        Det du vanligvis må oppgradere, skal allerede
+        være inkludert. Vi ønsker å skape en bolig
+        hvor arkitektur, funksjonalitet og materialvalg
+        er gjennomtenkt fra første strek.
     </p>
+
 </section>
 
 <section class="split">
+
     <img src="Moderne inngang med varm kveldsbelysning.png"
-         alt="Villa Ella med stående trekledning og store vinduer"
-         loading="lazy">
+         alt="Villa Ella – arkitektonisk inngangsparti">
+
     <div class="split-text">
+
         <div class="eyebrow">Arkitektur</div>
+
         <h2>Tradisjon møter det moderne.</h2>
+
         <p>
-            Klassiske norske takformer kombinert med
-            moderne arkitektoniske detaljer,
-            store vindusflater og varme naturmaterialer.
+            Med røtter i norsk byggetradisjon kombinerer
+            Villa Ella klassiske takformer med moderne
+            arkitektur, store vindusflater og naturlige
+            materialer.
         </p>
+
         <p>
-            Et hjem utviklet for hverdagen,
-            med et uttrykk som skal vare i generasjoner.
+            Et tidløst uttrykk som skal være like
+            attraktivt i årene fremover som den dagen
+            du flytter inn.
         </p>
-        <a class="button button-dark" href="#materialer">
-            Oppdag detaljene
-        </a>
+
     </div>
+
 </section>
 
 <section class="materials" id="materialer">
-    <div class="eyebrow">Gjennomtenkt kvalitet</div>
+
+    <div class="eyebrow">Gjennomført kvalitet</div>
+
     <h2>Det ligger i detaljene.</h2>
+
     <p>
-        Materialer som harmonerer.
-        En helhet fra utsiden og inn.
+        Vi utvikler Villa Ella med materialer og
+        løsninger som skal skape en naturlig helhet,
+        både utvendig og innvendig.
     </p>
 
     <div class="material-grid">
-        <article>
-            <h3>Eksteriør</h3>
-            <p>
-                Mørk, naturlig trekledning,
-                sorte vinduer og et stilrent
-                tak med stående falser.
-            </p>
-        </article>
 
-        <article>
-            <h3>Interiør</h3>
+        <div class="material">
+            <h3>Naturlig trekledning</h3>
             <p>
-                Hellimt eikeparkett, høye eikedører
-                og en gjennomgående materialpalett
-                fra gulvlister til trapp.
+                Brent, børstet og oljet trekledning
+                med et varmt og karakteristisk uttrykk.
             </p>
-        </article>
+        </div>
 
-        <article>
-            <h3>Helheten</h3>
+        <div class="material">
+            <h3>Gjennomgående eik</h3>
             <p>
-                Gjennomtenkte planløsninger,
-                naturlig lys og funksjonelle
-                løsninger for hele familien.
+                Eikegulv, høye eikedører, gulvlister
+                og trapp i harmonerende fargetoner.
             </p>
-        </article>
+        </div>
+
+        <div class="material">
+            <h3>Arkitektoniske detaljer</h3>
+            <p>
+                Store vindusflater, mørke beslag
+                og gjennomtenkte overganger mellom
+                materialene.
+            </p>
+        </div>
+
+        <div class="material">
+            <h3>Kjøkken og interiør</h3>
+            <p>
+                Helhetlige løsninger hvor estetikk,
+                funksjonalitet og hverdagsliv møtes.
+            </p>
+        </div>
+
+        <div class="material">
+            <h3>Romfølelse</h3>
+            <p>
+                Naturlig lys, åpne oppholdsrom
+                og gjennomtenkte planløsninger.
+            </p>
+        </div>
+
+        <div class="material">
+            <h3>Ferdig oppgradert</h3>
+            <p>
+                Vår ambisjon er at de gode
+                materialvalgene skal være en del
+                av boligens standard.
+            </p>
+        </div>
+
     </div>
+
 </section>
 
-<section class="gallery">
+<div class="gallery">
+
+    <img src="Moderne skandinavisk hus ved innsjøen.png"
+         alt="Villa Ella – terrassefasade">
+
     <img src="Æ_113_NO_2026 - House_0 - Concept design_Visualization.png"
-         alt="Arkitektonisk visualisering av Villa Ella"
-         loading="lazy">
-    <p class="gallery-note">
-        Foreløpige illustrasjoner av boligkonseptet.
-        Endelig utforming og materialvalg kan avvike.
-    </p>
-</section>
+         alt="Villa Ella – eksteriør">
 
-<section class="intro" id="tomt">
+</div>
+
+<section class="land" id="tomt">
+
     <div class="eyebrow">Din tomt. Ditt hjem.</div>
-    <h2>Har du allerede funnet stedet?</h2>
+
+    <h2>Har du allerede tomten?</h2>
+
     <p>
-        Kanskje har du allerede tomten hvor du
-        drømmer om å bygge ditt nye hjem.
-        Villa Ella utvikles for kunder med egen
-        tomt rundt omkring i Norge.
+        Kanskje har du allerede funnet stedet hvor
+        du ønsker å bo. Villa Ella utvikles for kunder
+        med egen tomt over hele Norge.
     </p>
-    <br>
-    <a class="button button-dark" href="#kontakt">
-        Fortell oss om tomten din
+
+    <p>
+        Ta kontakt med oss for en uforpliktende
+        samtale om din tomt og mulighetene for
+        å bygge Villa Ella.
+    </p>
+
+    <a class="button" href="#kontakt">
+        Fortell oss om din tomt
     </a>
+
 </section>
 
-<section class="intro" id="om">
-    <div class="eyebrow">Om Villa Ella</div>
+<section class="about" id="omoss">
+
+    <div class="eyebrow">Historien bak</div>
+
     <h2>Boliger bygget på erfaring.</h2>
+
     <p>
-        Villa Ella er et nytt boligkonsept
-        utviklet med bakgrunn i over 35 års
-        erfaring med boligproduksjon.
-        Vårt mål er å kombinere god arkitektur,
-        håndverkskvalitet og gjennomtenkte
-        materialvalg til en fornuftig pris.
+        Villa Ella er et nytt boligkonsept basert på
+        over 35 års erfaring med boligproduksjon.
     </p>
+
+    <p>
+        Vår ambisjon er å kombinere solid håndverk,
+        effektiv byggeproduksjon og moderne arkitektur
+        med gjennomtenkte materialvalg.
+    </p>
+
+    <p>
+        Vi tror på kvalitet fremfor kvantitet,
+        og på å gjøre de riktige valgene fra starten.
+    </p>
+
 </section>
 
 <section class="contact" id="kontakt">
-    <div class="eyebrow">La oss snakke sammen</div>
-    <h2>Begynn reisen mot ditt nye hjem.</h2>
+
+    <div class="eyebrow">Kontakt oss</div>
+
+    <h2>La oss snakke om ditt fremtidige hjem.</h2>
+
     <p>
-        Har du egen tomt, eller ønsker du å vite
-        mer om Villa Ella? Ta gjerne kontakt
-        for en uforpliktende samtale.
+        Ønsker du å vite mer om Villa Ella?
+        Vi hører gjerne fra deg.
     </p>
-    <a class="button button-dark"
+
+    <a class="button"
        href="mailto:ingolf@ellagroup.eu">
-        Kontakt oss
+        Ta kontakt
     </a>
+
 </section>
 
 </main>
 
 <footer>
-    <div class="footer-name">villa ella</div>
+
+    <img src="logo.webp" alt="Villa Ella">
+
     <p>© 2026 Villa Ella</p>
-    <p>villaella.no</p>
+
+    <p>
+        Illustrasjoner og materialbeskrivelser er
+        foreløpige og kan bli endret.
+    </p>
+
 </footer>
 
 </body>
