@@ -152,6 +152,11 @@ nav a:hover {
 
 /* FORSIDE */
 
+.hero {
+    width: 100%;
+    background: var(--sand);
+}
+
 .hero img {
     width: 100%;
     height: auto;
@@ -183,9 +188,11 @@ nav a:hover {
 
 .split-image {
     min-height: 500px;
+    position: relative;
 }
 
 .split-image img {
+    position: absolute;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -200,24 +207,12 @@ nav a:hover {
     justify-content: center;
 }
 
-.full-image img {
-    width: 100%;
-    height: auto;
-}
-
-.image-caption {
-    padding: 12px 6%;
-    color: var(--muted);
-    font-size: 11px;
-    text-align: right;
-}
-
 /* PLANLØSNING */
 
 .floor-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    gap: 40px;
     margin-top: 45px;
 }
 
@@ -246,7 +241,15 @@ nav a:hover {
 .floor-image-link img {
     width: 100%;
     height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #f8f5ef;
     border: 1px solid #e5dcd0;
+    transition: opacity 0.2s;
+}
+
+.floor-image-link:hover img {
+    opacity: 0.85;
 }
 
 .floor-image-link span {
@@ -258,7 +261,7 @@ nav a:hover {
 }
 
 .plan-download {
-    margin-top: 20px;
+    margin-top: 35px;
 }
 
 .note {
@@ -468,7 +471,7 @@ footer p {
     margin-bottom: 8px;
 }
 
-/* MOBIL */
+/* NETTBRETT */
 
 @media (max-width: 900px) {
 
@@ -490,7 +493,13 @@ footer p {
     .split-text {
         padding: 50px 8%;
     }
+
+    .interior-text {
+        padding: 20px;
+    }
 }
+
+/* MOBIL */
 
 @media (max-width: 650px) {
 
@@ -534,6 +543,7 @@ footer p {
     }
 
     .split-image img {
+        position: static;
         height: auto;
     }
 
@@ -591,11 +601,11 @@ footer p {
 
 </header>
 
-<!-- FORSIDE -->
+<!-- HOVEDBILDE -->
 
 <section class="hero" id="hjem">
 
-    <img src="./villa-ella-hagefasade.webp"
+    <img src="./villa-ella-hagefasade.png"
          alt="Villa Ella – moderne norsk boligarkitektur"
          fetchpriority="high">
 
@@ -632,8 +642,8 @@ footer p {
 
     <div class="split-image">
 
-        <img src="./villa-ella-inngangsfasade.webp"
-             alt="Villa Ella – inngangsparti"
+        <img src="./villa-ella-inngangsfasade.png"
+             alt="Villa Ella – inngangsfasade"
              loading="lazy">
 
     </div>
@@ -695,18 +705,17 @@ footer p {
                 </p>
 
                 <a class="floor-image-link"
-                   href="./villa-ella-1-etasje.webp"
+                   href="./villa-ella-1-etasje.png"
                    target="_blank"
-                   rel="noopener"
-                   aria-label="Åpne plantegning av første etasje i full størrelse">
+                   rel="noopener">
 
-                    <img src="./villa-ella-1-etasje.webp"
+                    <img src="./villa-ella-1-etasje.png"
                          alt="Villa Ella – 3D-plantegning første etasje"
-                         width="1448"
-                         height="1086"
                          loading="lazy">
 
-                    <span>Vis plantegningen i full størrelse ↗</span>
+                    <span>
+                        Vis plantegningen i full størrelse ↗
+                    </span>
 
                 </a>
 
@@ -717,6 +726,8 @@ footer p {
                     <li>Romslig entré</li>
                     <li>Separat gjestetoalett</li>
                     <li>Vaskerom</li>
+                    <li>Innvendig bod</li>
+                    <li>Carport og utvendig bod</li>
                 </ul>
 
             </div>
@@ -733,18 +744,17 @@ footer p {
                 </p>
 
                 <a class="floor-image-link"
-                   href="./villa-ella-2-etasje.webp"
+                   href="./villa-ella-2-etasje.png"
                    target="_blank"
-                   rel="noopener"
-                   aria-label="Åpne plantegning av andre etasje i full størrelse">
+                   rel="noopener">
 
-                    <img src="./villa-ella-2-etasje.webp"
+                    <img src="./villa-ella-2-etasje.png"
                          alt="Villa Ella – 3D-plantegning andre etasje"
-                         width="1448"
-                         height="1086"
                          loading="lazy">
 
-                    <span>Vis plantegningen i full størrelse ↗</span>
+                    <span>
+                        Vis plantegningen i full størrelse ↗
+                    </span>
 
                 </a>
 
@@ -765,31 +775,17 @@ footer p {
                href="./villa-ella-plantegninger.pdf"
                download>
 
-                Last ned begge plantegningene (PDF)
+                Last ned plantegningene (PDF)
 
             </a>
 
         </div>
 
         <p class="note center">
-            3D-plantegninger er illustrasjoner.
+            3D-plantegningene er illustrasjoner.
             Endelige mål og detaljer fremgår av prosjekterte tegninger.
         </p>
 
-    </div>
-
-</section>
-
-<!-- STORT BOLIGBILDE -->
-
-<section class="full-image">
-
-    <img src="./villa-ella-hagefasade-carport.webp"
-         alt="Villa Ella – hagefasaden sett fra carporten"
-         loading="lazy">
-
-    <div class="image-caption">
-        Illustrasjon – hagefasaden sett fra carporten
     </div>
 
 </section>
@@ -819,7 +815,7 @@ footer p {
 
 <!-- STANDARDLEVERANSE -->
 
-<section class="materials">
+<section class="materials" id="materialer">
 
     <div class="container">
 
@@ -979,7 +975,7 @@ footer p {
 
     <div class="split-image">
 
-        <img src="./villa-ella-carport.webp"
+        <img src="./villa-ella-carport.png"
              alt="Villa Ella – carport og mørk trekledning"
              loading="lazy">
 
@@ -989,7 +985,7 @@ footer p {
 
 <!-- INTERIØRKONSEPTER -->
 
-<section class="interior">
+<section class="interior" id="interior">
 
     <div class="container">
 
@@ -1186,7 +1182,7 @@ footer p {
 
 <!-- EGEN TOMT -->
 
-<section class="land">
+<section class="land" id="tomt">
 
     <div class="container">
 
