@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Villa Ella – Ferdig oppgradert</title>
+
+<meta name="description" content="Villa Ella. Moderne arkitektur, norske tradisjoner og gjennomtenkte materialvalg. Et boligkonsept basert på 35 års erfaring.">
+
 <style>
 
 :root {
@@ -53,6 +63,11 @@ p {
 a {
     text-decoration: none;
     color: inherit;
+}
+
+a:focus-visible {
+    outline: 2px solid #917353;
+    outline-offset: 4px;
 }
 
 img {
@@ -174,6 +189,7 @@ nav a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
 }
 
 .split-text {
@@ -208,6 +224,7 @@ nav a:hover {
 .floor-card {
     border-top: 1px solid #c9bbaa;
     padding-top: 25px;
+    min-width: 0;
 }
 
 .floor-card ul {
@@ -218,6 +235,30 @@ nav a:hover {
     font-size: 15px;
     padding: 7px 0;
     border-bottom: 1px solid #e5dcd0;
+}
+
+.floor-image-link {
+    display: block;
+    margin: 24px 0;
+    color: var(--brown);
+}
+
+.floor-image-link img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #e5dcd0;
+}
+
+.floor-image-link span {
+    display: block;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    padding: 8px 0;
+}
+
+.plan-download {
+    margin-top: 20px;
 }
 
 .note {
@@ -274,8 +315,6 @@ nav a:hover {
     font-size: 15px;
     color: #62574c;
 }
-
-/* Fremtidige produktbilder */
 
 .material-card img {
     aspect-ratio: 4 / 3;
@@ -451,7 +490,6 @@ footer p {
     .split-text {
         padding: 50px 8%;
     }
-
 }
 
 @media (max-width: 650px) {
@@ -526,7 +564,6 @@ footer p {
     .interior-color {
         height: 170px;
     }
-
 }
 
 </style>
@@ -546,6 +583,7 @@ footer p {
 
     <nav aria-label="Hovedmeny">
         <a href="#boligen">Våre boliger</a>
+        <a href="#planlosning">Plantegninger</a>
         <a href="#konsept">Vårt konsept</a>
         <a href="#omoss">Om oss</a>
         <a href="#kontakt">Kontakt</a>
@@ -557,7 +595,7 @@ footer p {
 
 <section class="hero" id="hjem">
 
-    <img src="./Moderne skandinavisk hus ved innsjøen.png"
+    <img src="./villa-ella-hagefasade.webp"
          alt="Villa Ella – moderne norsk boligarkitektur"
          fetchpriority="high">
 
@@ -594,7 +632,7 @@ footer p {
 
     <div class="split-image">
 
-        <img src="./Moderne inngang med varm kveldsbelysning.png"
+        <img src="./villa-ella-inngangsfasade.webp"
              alt="Villa Ella – inngangsparti"
              loading="lazy">
 
@@ -626,7 +664,7 @@ footer p {
 
 <!-- PLANLØSNING -->
 
-<section>
+<section id="planlosning">
 
     <div class="container">
 
@@ -656,7 +694,21 @@ footer p {
                     med egen foreldreavdeling.
                 </p>
 
-                <!-- Fremtidig plantegning første etasje -->
+                <a class="floor-image-link"
+                   href="./villa-ella-1-etasje.webp"
+                   target="_blank"
+                   rel="noopener"
+                   aria-label="Åpne plantegning av første etasje i full størrelse">
+
+                    <img src="./villa-ella-1-etasje.webp"
+                         alt="Villa Ella – 3D-plantegning første etasje"
+                         width="1448"
+                         height="1086"
+                         loading="lazy">
+
+                    <span>Vis plantegningen i full størrelse ↗</span>
+
+                </a>
 
                 <ul>
                     <li>Åpen kjøkken- og stueløsning</li>
@@ -664,6 +716,7 @@ footer p {
                     <li>Privat bad til hovedsoverom</li>
                     <li>Romslig entré</li>
                     <li>Separat gjestetoalett</li>
+                    <li>Vaskerom</li>
                 </ul>
 
             </div>
@@ -679,7 +732,21 @@ footer p {
                     og TV-stue i den store arken.
                 </p>
 
-                <!-- Fremtidig plantegning andre etasje -->
+                <a class="floor-image-link"
+                   href="./villa-ella-2-etasje.webp"
+                   target="_blank"
+                   rel="noopener"
+                   aria-label="Åpne plantegning av andre etasje i full størrelse">
+
+                    <img src="./villa-ella-2-etasje.webp"
+                         alt="Villa Ella – 3D-plantegning andre etasje"
+                         width="1448"
+                         height="1086"
+                         loading="lazy">
+
+                    <span>Vis plantegningen i full størrelse ↗</span>
+
+                </a>
 
                 <ul>
                     <li>Tre soverom</li>
@@ -692,8 +759,21 @@ footer p {
 
         </div>
 
+        <div class="center plan-download">
+
+            <a class="button"
+               href="./villa-ella-plantegninger.pdf"
+               download>
+
+                Last ned begge plantegningene (PDF)
+
+            </a>
+
+        </div>
+
         <p class="note center">
-            Endelige plantegninger kommer.
+            3D-plantegninger er illustrasjoner.
+            Endelige mål og detaljer fremgår av prosjekterte tegninger.
         </p>
 
     </div>
@@ -704,12 +784,12 @@ footer p {
 
 <section class="full-image">
 
-    <img src="./Æ_113_NO_2026 - House_0 - Concept design_Visualization.png"
-         alt="Villa Ella – arkitektonisk konsept"
+    <img src="./villa-ella-hagefasade-carport.webp"
+         alt="Villa Ella – hagefasaden sett fra carporten"
          loading="lazy">
 
     <div class="image-caption">
-        Foreløpig arkitektonisk illustrasjon
+        Illustrasjon – hagefasaden sett fra carporten
     </div>
 
 </section>
@@ -752,8 +832,7 @@ footer p {
             <p>
                 Vi har valgt å koordinere materialer,
                 innredning og detaljer allerede fra starten.
-                Resultatet skal være en bolig hvor alt
-                harmonerer.
+                Resultatet skal være en bolig hvor alt harmonerer.
             </p>
 
         </div>
@@ -761,8 +840,6 @@ footer p {
         <div class="material-grid">
 
             <article class="material-card">
-
-                <!-- Produktbilde parkett -->
 
                 <h3>Limt eikeparkett</h3>
 
@@ -775,12 +852,10 @@ footer p {
 
             <article class="material-card">
 
-                <!-- Produktbilde dører -->
-
-                <h3>Eikedører – 220 cm</h3>
+                <h3>Eikefinerte dører – 220 cm</h3>
 
                 <p>
-                    Høye innerdører i eik som understreker
+                    Høye innerdører med eikefinér som understreker
                     boligens arkitektur og romfølelse.
                 </p>
 
@@ -788,20 +863,16 @@ footer p {
 
             <article class="material-card">
 
-                <!-- Produktbilde trapp -->
-
                 <h3>Eiketrapp og detaljer</h3>
 
                 <p>
-                    Trapp, gulvlister og blomsterbrett
+                    Trapp, gulvlister, gerikter og blomsterbrett
                     i harmonerende eiketoner.
                 </p>
 
             </article>
 
             <article class="material-card">
-
-                <!-- Produktbilde kjøkken -->
 
                 <h3>Eksklusivt kjøkken</h3>
 
@@ -814,8 +885,6 @@ footer p {
 
             <article class="material-card">
 
-                <!-- Produktbilde baderom -->
-
                 <h3>Gjennomførte baderom</h3>
 
                 <p>
@@ -826,8 +895,6 @@ footer p {
             </article>
 
             <article class="material-card">
-
-                <!-- Produktbilde garderobe -->
 
                 <h3>Garderober</h3>
 
@@ -840,26 +907,22 @@ footer p {
 
             <article class="material-card">
 
-                <!-- Produktbilde listfrie overganger -->
-
                 <h3>Rene linjer</h3>
 
                 <p>
-                    Malte flater og listfrie overganger
-                    mot tak og rundt vinduer.
+                    Malte flater og gjennomtenkte overganger,
+                    med harmonerende gerikter og gulvlister.
                 </p>
 
             </article>
 
             <article class="material-card">
 
-                <!-- Produktbilde belysning -->
-
                 <h3>Integrert belysning</h3>
 
                 <p>
-                    Downlights og gjennomtenkt belysning
-                    tilpasset boligens rom.
+                    Gjennomtenkt belysning tilpasset boligens rom
+                    og den utvendige arkitekturen.
                 </p>
 
             </article>
@@ -869,7 +932,7 @@ footer p {
                 <h3>Varme og komfort</h3>
 
                 <p>
-                    Varmekabler i alle rom er planlagt
+                    Varmekabler i første etasje er planlagt
                     som en del av standardleveransen.
                 </p>
 
@@ -916,8 +979,8 @@ footer p {
 
     <div class="split-image">
 
-        <img src="./Moderne skandinavisk hus ved innsjøen.png"
-             alt="Mørkebrun trekledning og sorte arkitektoniske detaljer"
+        <img src="./villa-ella-carport.webp"
+             alt="Villa Ella – carport og mørk trekledning"
              loading="lazy">
 
     </div>
@@ -1173,9 +1236,11 @@ footer p {
             </a>
 
             <p style="margin-top:25px;">
+
                 <a href="mailto:ingolf@ellagroup.eu">
                     ingolf@ellagroup.eu
                 </a>
+
             </p>
 
         </div>
@@ -1206,6 +1271,8 @@ footer p {
     <p>
         Illustrasjoner, planløsninger og materialbeskrivelser
         er foreløpige og kan bli endret.
+        Terrasser, møbler og øvrige utomhusarbeider i illustrasjonene
+        inngår ikke i standardleveransen.
     </p>
 
 </footer>
